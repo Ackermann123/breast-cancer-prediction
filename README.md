@@ -22,4 +22,4 @@ python breast_cancer_prediction.py
 Python, scikit-learn, pandas, NumPy, matplotlib, seaborn
 
 ## Author
-Akinade Boluwatife Comfort - B.Sc. Engineering Physics
+Akinade Boluwatife
